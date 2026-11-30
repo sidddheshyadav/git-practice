@@ -1,3 +1,4 @@
 I am learning Git and GitHub
 Now I am learning Git branches
 I can push my code to GitHub
+I understand Git Pull
